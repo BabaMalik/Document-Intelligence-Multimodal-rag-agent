@@ -2,7 +2,7 @@ import logging
 
 from langchain_core.documents import Document
 
-logger = logging.getLogger(__name__)
+logger = logging.getLogger(__name__):
 
 
 class ContextAssembler:
