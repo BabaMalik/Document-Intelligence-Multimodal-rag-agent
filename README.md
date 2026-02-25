@@ -120,8 +120,8 @@ The fastest way to run the entire project. No Python setup required.
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/YOUR_USERNAME/multimodal-rag-agent.git
-cd multimodal-rag-agent
+git clone https://github.com/YOUR_USERNAME/Document-Intelligence-Multimodal-rag-agent.git
+cd Document-Intelligence-multimodal-rag-agent
 
 # 2. Set your OpenAI API key
 cp .env.example .env
@@ -140,8 +140,8 @@ docker compose up --build
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/YOUR_USERNAME/multimodal-rag-agent.git
-cd multimodal-rag-agent
+git clone https://github.com/YOUR_USERNAME/Document-Intelligence-Multimodal-rag-agent.git
+cd Document-Intelligence-Multimodal-rag-agent
 
 # 2. Run the setup script
 chmod +x setup.sh
